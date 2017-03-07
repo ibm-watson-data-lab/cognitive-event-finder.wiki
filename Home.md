@@ -1,5 +1,5 @@
 Welcome to the cognitive-event-finder wiki!
 
-[DemoScreenTesting]
+[[DemoScreenTesting]]
 
-[MobileTesting]
+[[MobileTesting]]
